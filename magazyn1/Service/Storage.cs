@@ -29,7 +29,7 @@ namespace magazyn.Service
             var product = await _graffitiService.PobierzProduktPoKodzieLubIndeksieAsync(productId);
             if (product == null) return false;
 
-            // 2. Szukamy kartonu jeśli nie ma tworzymy nowy
+            // 2. Szukamy kartonu, jeśli nie ma tworzymy nowy
             var box = GetBox(boxCode);
             if (box == null)
             {
